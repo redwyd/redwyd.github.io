@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello! My full name is **Yidan Wang (Eden)**, and I was born in June 2001. I am currently a third-year Ph.D. student at the **Institute of Information Engineering (IIE), University of Chinese Academy of Sciences (UCAS)**, under the supervision of Academician [Binxing Fang](https://en.wikipedia.org/wiki/Fang_Binxing)  and Prof. [Yanan Cao](https://people.ucas.ac.cn/~caoyanan). Previously, I received my B.Eng. degree with a major in [Cyberspace Security](https://cst.qd.sdu.edu.cn/) from [Shandong University](https://www.sdu.edu.cn/) in 2022.
+Hello! My full name is **Yidan Wang (Eden)**, and I was born in June 2001. I am currently a fifth-year Ph.D. student at the **Institute of Information Engineering (IIE), University of Chinese Academy of Sciences (UCAS)**, under the supervision of Academician [Binxing Fang](https://en.wikipedia.org/wiki/Fang_Binxing)  and Prof. [Yanan Cao](https://people.ucas.ac.cn/~caoyanan). Previously, I received my B.Eng. degree with a major in [Cyberspace Security](https://cst.qd.sdu.edu.cn/) from [Shandong University](https://www.sdu.edu.cn/) in 2022.
 
 My research primarily focuses on two areas:
 - LLM watermarking techniques for AI safety
@@ -84,8 +84,8 @@ Open to collaboration and happy to discuss any shared interests！
 - **[Multi-bit Watermark in NLP](https://github.com/redwyd/redwyd.github.io/blob/main/lectures/Multi-bit%20Watermark.pdf)**
 
 # Awards
-- **Director’s Award for Excellence, IIE-CAS** (中国科学院信息工程研究所所长优秀奖)
 - **Merit Student of the University of CAS** (中国科学院大学三好学生)
+- **Director’s Award for Excellence, IIE-CAS** (中国科学院信息工程研究所所长优秀奖)
 
 # Motto
 <div class="intro-container">
