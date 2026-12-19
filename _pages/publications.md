@@ -73,6 +73,15 @@ hr {
 <hr>
 
 <div class="publication">
+<div class="pub-title">WorldCup Sampling for Multi-bit LLM Watermarking</div>
+<div class="pub-authors"><span style="font-weight: bold; text-decoration: underline;">Yidan Wang</span>, Yubing Ren, Yanan Cao, Li Guo</div>
+<div class="pub-venue-links">
+    <span class="pub-venue">ICLR'27</span>
+    <span class="pub-links">[<a href="https://arxiv.org/abs/2602.01752">Paper</a>] [<a href="https://github.com/redwyd/WorldCup">Code</a>]</span>
+</div>
+</div>
+
+<div class="publication">
 <div class="pub-title">PIG: Privacy Jailbreak Attack on LLMs via Gradient-based Iterative In-Context Optimization</div>
 <div class="pub-authors"><span style="font-weight: bold; text-decoration: underline;">Yidan Wang</span>, Yanan Cao, Yubing Ren, Fang Fang, Zheng Lin, Binxing Fang</div>
 <div class="pub-venue-links">

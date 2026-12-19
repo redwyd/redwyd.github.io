@@ -41,6 +41,18 @@ Open to collaboration and happy to discuss any shared interests！
 
 # Publications
 <div class="paper-container">
+<div class="paper-image" style="align-self: center;">
+<a href="images/WorldCup.png"><img src="images/WorldCup.png" alt="WorldCup sampling and message decoding"></a>
+</div>
+<div class="paper-text">
+<div class="paper-title">WorldCup Sampling for Multi-bit LLM Watermarking</div>
+<p class="paper-authors"><strong style="text-decoration-line: underline;">Yidan Wang</strong>, Yubing Ren, Yanan Cao, Li Guo</p>
+<p class="paper-venue">ICLR'27</p>
+<p class="paper-links"><a href="https://arxiv.org/abs/2602.01752">[Paper]</a> <a href="https://github.com/redwyd/WorldCup">[Code]</a></p>
+</div>
+</div>
+
+<div class="paper-container">
 <div class="paper-image">
 <img src="images/PIG.png" alt="paper">
 </div>
@@ -72,6 +84,7 @@ Open to collaboration and happy to discuss any shared interests！
 - **[Multi-bit Watermark in NLP](https://github.com/redwyd/redwyd.github.io/blob/main/lectures/Multi-bit%20Watermark.pdf)**
 
 # Awards
+- **Director’s Award for Excellence, IIE-CAS** (中国科学院信息工程研究所所长优秀奖)
 - **Merit Student of the University of CAS** (中国科学院大学三好学生)
 
 # Motto
