@@ -86,7 +86,7 @@ Open to collaboration and happy to discuss any shared interests！
 # Awards
 - **Merit Student of the University of CAS** (中国科学院大学三好学生)
 - **Director’s Award for Excellence, IIE-CAS** (中国科学院信息工程研究所所长优秀奖)
-- *ICML Gold Reviewer Award*. ICML 2026
+- **ICML 2026 Gold Reviewer Award** (国际机器学习会议金牌审稿人奖)
 
 # Motto
 <div class="intro-container">
